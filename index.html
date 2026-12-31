@@ -727,7 +727,7 @@ function shareReveal() {
   const text = `【ヒス回避ゲーム】理不尽ヒス10問を完全制覇したら……\n` +
     `封印されていた「新たな試練」が出現した👹⚡\n` +
     `10問完全制覇者にしか見えない最終ステージ。あなたは辿り着けるか？\n` +
-    `#ヒス回避ゲーム #新たな試練 #伝説のヒス回避マスター ${shareLink("reveal")}`;
+    `#ヒス回避ゲーム #REDFREEGAMES #新たな試練 #伝説のヒス回避マスター ${shareLink("reveal")}`;
   track("share", { kind: "reveal", mode: "HARD" });
   window.open("https://twitter.com/intent/tweet?text=" + encodeURIComponent(text), "_blank", "noopener");
 }
@@ -903,15 +903,15 @@ function share() {
         const stage = L.oni ? m.label : `${m.label}＋隠しEXステージ${CONFIG.EX_GOAL}問`;
         const odds = L.oni ? "生存率約8%" : "生存率約3%";   // 全問最善手を選んだ時の実際の突破率（鬼0.7^7・EX0.3^3）
         return `${odds}の地獄をくぐり抜けて【${stage}】を完全クリア！！\n` +
-          `称号【${title}】を獲得した！全人類これ回避できる？？\n\n#ヒス回避ゲーム #神回避\n${url}`;
+          `称号【${title}】を獲得した！全人類これ回避できる？？\n\n#ヒス回避ゲーム #REDFREEGAMES #神回避\n${url}`;
       }
-      return `【${m.label}】を完全クリア！\n称号【${title}】を獲得。次はもっと理不尽なやつが来るらしい……\n\n#ヒス回避ゲーム #神回避\n${url}`;
+      return `【${m.label}】を完全クリア！\n称号【${title}】を獲得。次はもっと理不尽なやつが来るらしい……\n\n#ヒス回避ゲーム #REDFREEGAMES #神回避\n${url}`;
     }
     const where = L.endless ? "隠しEX・" : m.demon ? "鬼モード・" : `${m.label}・`;
     const odds = L.endless || m.demon ? `／生存率${L.rate}%` : "";   // 生存率は運が絡む隠しEX・鬼モードだけ出す
     return `【敗因：${where}${L.reached}問目${odds}】\n` +
       `『${choice}』って答えたら、『${reason}』ってキレられて爆死したんだがwwww\n` +
-      `【${deathTitle(L)}】獲得。${deathPunch(L)}\n\n#ヒス回避ゲーム #理不尽ゲー\n${url}`;
+      `【${deathTitle(L)}】獲得。${deathPunch(L)}\n\n#ヒス回避ゲーム #REDFREEGAMES #理不尽ゲー\n${url}`;
   };
   // Xの文字数上限（全角2・URLは23換算で280）に収まるよう末尾を詰める。
   // オチになるキレ理由はできるだけ残したいので、先に自分の回答を詰め、それでも長ければキレ理由を詰める
